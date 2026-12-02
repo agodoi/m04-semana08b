@@ -24,8 +24,6 @@ Cada grupo terá 18min para explorar qualquer questão técnica do projeto para 
 
 #### 4) Profundidade de Conceitos
 
-#### 5) Padrão ABNT
-
 ## Kahoot Geral
 
 Os 07 primeiros alunos terão a chance de ganhar um sonho de valsa.
